@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Personal portfolio showcasing life journey, education, skills, and aspirations.">
+  <title>Home — Your Name</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <script defer src="assets/js/script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">Your Name</a>
+      <nav aria-label="Main navigation">
+        <button id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        <ul id="primary-nav" class="nav-list" data-hidden="true">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="childhood.html">Childhood</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="aspirations.html">Future</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" aria-pressed="false" title="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Hi — I'm <span class="accent">Your Name</span></h1>
+      <p class="lead">A university student studying <strong>Computer Science</strong>. I build things, learn constantly, and tell stories through code and design.</p>
+      <p class="cta-row">
+        <a class="btn" href="education.html">My Education</a>
+        <a class="btn ghost" href="skills.html">My Skills</a>
+      </p>
+    </section>
+
+    <section class="timeline" aria-labelledby="journey">
+      <h2 id="journey">My Journey — quick highlights</h2>
+      <ol>
+        <li><strong>Childhood:</strong> Curious tinkerer — built first model car at age 8.</li>
+        <li><strong>High School:</strong> Robotics club and debate team.</li>
+        <li><strong>University:</strong> Pursuing a BSc, doing projects in web and ML.</li>
+      </ol>
+    </section>
+
+    <section class="cards" aria-label="featured work">
+      <article class="card">
+        <h3>Projects</h3>
+        <p>Small portfolio of class projects, web apps, and open-source contributions.</p>
+        <a href="https://github.com/yourusername/personal-portfolio" class="small-link" target="_blank" rel="noopener">View GitHub repo →</a>
+      </article>
+
+      <article class="card">
+        <h3>Interests</h3>
+        <p>UX design, accessible web, data visualization, and photography.</p>
+      </article>
+
+      <article class="card">
+        <h3>Contact</h3>
+        <p>Want to collaborate or ask a question? Reach out on the contact page.</p>
+        <a href="contact.html" class="small-link">Get in touch →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — Built with HTML, CSS & JavaScript.</p>
+      <p class="footer-links">
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
